@@ -21,7 +21,7 @@
 > py template
 
 ```python
-    from haf.mark import test, skip, parameterize
+from haf.mark import test, skip, parameterize
 from haf.case import BaseCase
 
 
