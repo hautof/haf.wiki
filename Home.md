@@ -1,6 +1,34 @@
 Welcome to the haf wiki!
 
+### haf    
+    
+    The http api auto test framework. 
 
 - pypi : https://pypi.org/project/haf/
 - doc : https://haf-doc.readthedocs.io/en/dev-2.1.0/
 - Quick Start : https://github.com/tsbxmw/haf/wiki/Quick-Start
+
+[![Build Status](https://travis-ci.org/tsbxmw/haf.svg?branch=master)](https://travis-ci.org/tsbxmw/haf)
+[![Documentation Status](https://readthedocs.org/projects/haf/badge/?version=latest)](https://haf.readthedocs.io/en/latest/?badge=latest)               
+
+![report](https://github.com/tsbxmw/haf/blob/master/docs/show/report.gif)
+![all](https://github.com/tsbxmw/haf/blob/master/docs/show/all.gif)
+
+
+### new features
+
+
+- based on local test runner 
+
+- support xlsx,json,yml,py cases
+
+- report generate with html-template
+
+- multi-processes on different machines
+
+- multi-runners
+
+- web-server support restful api based on flask
+
+- only mode : loader/runner/recorder/webserver/bus support
+
