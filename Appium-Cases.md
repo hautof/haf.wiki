@@ -20,17 +20,17 @@
 
 #### test stages
 
-```json
+```java
     {
-	"id": 1,                                    # stage id
-	"name": "先退下",                            # stage name
-	"operation": "click",                       # stage action , support click, swipe, send_keys
+	"id": 1,                                    \\ stage id
+	"name": "先退下",                            \\ stage name
+	"operation": "click",                       \\ stage action , support click, swipe, send_keys
 	"path": {                                  
-		"xpath": "//*[@text='先退下']"       # to locate the element, support xpath, id, name, ...
+		"xpath": "//*[@text='先退下']"       \\ to locate the element, support xpath, id, name, ...
 	},
-	"try": true,                                 # try, if true: stage can failed, if false: fast failed case
-	"info": null,                                # info: if `action` is `send_keys", {"keys": "here is the infos"}
-	"sleep": 1                                   # after action, sleep time
+	"try": true,                                 \\ try, if true: stage can failed, if false: fast failed case
+	"info": null,                                \\ info: if `action` is `send_keys", {"keys": "here is the infos"}
+	"sleep": 1                                   \\ after action, sleep time
     }
 ```
 
