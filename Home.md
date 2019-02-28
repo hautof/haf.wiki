@@ -9,7 +9,7 @@ Welcome to the haf wiki!
 - doc : https://haf-doc.readthedocs.io/en/dev-2.1.0/
 - Quick Start : https://github.com/tsbxmw/haf/wiki/Quick-Start
 
-[![Build Status](https://travis-ci.org/tsbxmw/haf.svg?branch=master)](https://travis-ci.org/tsbxmw/haf)
+[![Build Status](https://travis-ci.org/tsbxmw/haf.svg?branch=master)](https://travis-ci.org/hautof/haf)
 [![Documentation Status](https://readthedocs.org/projects/haf/badge/?version=latest)](https://haf.readthedocs.io/en/latest/?badge=latest)               
 
 ![report](https://github.com/tsbxmw/haf/blob/master/docs/show/report.gif)
