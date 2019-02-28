@@ -2,8 +2,9 @@ Welcome to the haf wiki!
 
 ### haf    
     
-    The http api auto test framework. 
+    The high automation framework. 
 
+- haf-sample : https://github.com/hautof/haf-sample
 - pypi : https://pypi.org/project/haf/
 - doc : https://haf-doc.readthedocs.io/en/dev-2.1.0/
 - Quick Start : https://github.com/tsbxmw/haf/wiki/Quick-Start
@@ -13,6 +14,7 @@ Welcome to the haf wiki!
 
 ![report](https://github.com/tsbxmw/haf/blob/master/docs/show/report.gif)
 ![all](https://github.com/tsbxmw/haf/blob/master/docs/show/all.gif)
+![app](https://github.com/tsbxmw/haf/blob/master/docs/show/report-app.gif)
 
 
 ### new features
