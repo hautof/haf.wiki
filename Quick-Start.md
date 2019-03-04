@@ -18,6 +18,12 @@
 
 #### case template
 
+> using init to get template
+
+```bash
+    python -m haf run init
+```
+
 > py template
 
 ```python
