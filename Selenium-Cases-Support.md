@@ -1,5 +1,7 @@
 ## Selenium Cases Support 
 
+### ONLY SUPPORT for VERSION >= HAF-2.6.2
+
 ### Web UI cases
 
 ### NOTICE : must have webdriver
