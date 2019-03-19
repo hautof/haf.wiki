@@ -4,10 +4,10 @@ Welcome to the haf wiki!
     
     The high automation framework. 
 
+- Quick Start : https://github.com/tsbxmw/haf/wiki/Quick-Start
 - haf-sample : https://github.com/hautof/haf-sample
 - pypi : https://pypi.org/project/haf/
 - doc : https://haf-doc.readthedocs.io/en/dev-2.1.0/
-- Quick Start : https://github.com/tsbxmw/haf/wiki/Quick-Start
 
 [![Build Status](https://travis-ci.org/hautof/haf.svg?branch=master)](https://travis-ci.org/hautof/haf)
 [![Documentation Status](https://readthedocs.org/projects/haf/badge/?version=latest)](https://haf.readthedocs.io/en/latest/?badge=latest)               
