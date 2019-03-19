@@ -11,6 +11,7 @@ Welcome to the haf wiki!
 
 [![Build Status](https://travis-ci.org/hautof/haf.svg?branch=master)](https://travis-ci.org/hautof/haf)
 [![Documentation Status](https://readthedocs.org/projects/haf/badge/?version=latest)](https://haf.readthedocs.io/en/latest/?badge=latest)               
+![PyPI](https://img.shields.io/pypi/v/haf.svg)
 
 ![report](https://github.com/tsbxmw/haf/blob/master/docs/show/report.gif)
 ![all](https://github.com/tsbxmw/haf/blob/master/docs/show/all.gif)
