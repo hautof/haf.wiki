@@ -24,6 +24,22 @@
     python -m haf run init
 ```
 
+> dir into haf-sample
+
+- run the api samples
+
+```bash
+    python -m haf run -c=config.json
+```
+
+- run the web selenium sample : must have chrome driver in the system path
+
+```bash
+    python -m haf run -c=config-web.json
+```
+
+#### other usages
+
 > py template
 
 ```python
