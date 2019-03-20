@@ -1,3 +1,7 @@
+only support windows.
+
+> download from the release.
+
 #### how to build
 
 ```bat
