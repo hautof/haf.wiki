@@ -1,3 +1,11 @@
+### init
+
+> usage
+
+```python
+    python -m haf run init
+```
+
 ### run
 
 > usage
@@ -9,7 +17,7 @@
 | param | param-easy |  desc | type | remark | sample | json config |
 |----|----|----|----|----|---------|-------------------|
 | --name | -name | the test name | string | if not name, default is autotest | -name=Haf | ```{"name": "Haf"} ``` |
-| --case | -case | the case path name | string, split by ',' | | -case=./cases/test.xlsx | ``` "case": [ { "case_path": "./case/test.xlsx" }] ```|
+| --case | -case | the case path name | string | split by ',' | -case=./cases/test.xlsx | ``` "case": [ { "case_path": "./case/test.xlsx" }] ```|
 | --api | -api | test type is api | boolean | default is true | -api=true | ``` "type" : "api" ``` |
 | --only-runner | -ol | only mode of runner | boolean | default is false | -ol=true | ``` "runner": { "only": true } ``` |
 | --runner-count | -rc | the runner count | int | default is 1 | -rc=4 | ``` "runner" : { "count": 4 } ``` |
