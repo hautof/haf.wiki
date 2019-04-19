@@ -23,3 +23,10 @@
 | --report-export-dir | -red | export hteml report path | string | default is ./data/report-export.html | -red=./report-export.html | ``` "report": { "report_export_path": "./report-export.html" } ```|
 | --log-dir | -ld | log output dir | string | default is ./data | -ld=./data | ``` "log": { "log_path": "./data" } ```|
 | --only-loader | -ol | only loader mode | boolean | default is false, always with --bus-server | -ol=true -bs=hafbus@localhost:9000 | ``` "loader": { "only": true } ```|
+| --only-recorder | -ore | only recorder mode | boolean | default is false | -ore=true | ``` "recorder": { "only": true } ``` |
+| --config | -c | config path | string | default is None | -c=config.json | none |
+| --debug | -debug | debug mode | boolean | default is False | -debug=true | ``` "debug": true ``` |
+| --console | -console | console after test | boolean | default is false | -console=true | ``` "console": true ``` |
+| --no-output | -nout | out put or not | boolean | default is flase | -nout=true | ``` "nout": true ``` |
+| --filter-case | -fc | run cases in fc | string | split by ',' | -fc=Test1,Test2 | ``` "filter_case": [ "Test1", "test2"] ``` |
+| --local-logger | -llog | local logger, write log to ./data/log/log.log | boolean | default is false, use haf logger | -llog=true | ``` "local_logger" : true ```|
